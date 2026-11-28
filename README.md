@@ -43,6 +43,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
+| [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 | [0523-continuous-subarray-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0605-can-place-flowers) |
@@ -330,6 +331,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0032-longest-valid-parentheses) |
 | [0132-palindrome-partitioning-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0132-palindrome-partitioning-ii) |
 | [0312-burst-balloons](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0312-burst-balloons) |
+| [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0678-valid-parenthesis-string) |
 | [0764-largest-plus-sign](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0764-largest-plus-sign) |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0032-longest-valid-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0076-minimum-window-substring) |
 | [0132-palindrome-partitioning-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0132-palindrome-partitioning-ii) |
+| [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0678-valid-parenthesis-string) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
@@ -518,4 +521,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
+## Knapsack Problem
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
+## 0-1 Knapsack
+|  |
+| ------- |
+| [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 <!---LeetCode Topics End-->
