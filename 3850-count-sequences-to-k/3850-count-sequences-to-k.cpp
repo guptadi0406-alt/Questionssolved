@@ -10,8 +10,8 @@ class Solution {
         if(i==n){
             return x==0 && y==0 && z==0;
         }
-        int& res = dp[i][x + 2 * n][y + n][z + n];
-        if (res != -1) return res;
+
+        if (dp[i][x + 2 * n][y + n][z + n] != -1) return dp[i][x + 2 * n][y + n][z + n];
 
         int ans = 0;
         if(num[i]==1){
@@ -29,7 +29,7 @@ class Solution {
         }
 
 
-        return res = ans ;
+        return dp[i][x + 2 * n][y + n][z + n] = ans ;
     }
 public:
     int countSequences(vector<int>& nums, long long k) {
