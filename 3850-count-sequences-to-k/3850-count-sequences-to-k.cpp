@@ -1,7 +1,7 @@
 class Solution {
 
     vector<int> num;
-    int n;
+    int n,offset;
    
     int rec(int i,int x,int y,int z,int dp[][80][80][80]){
         int rem = n - i;
@@ -11,7 +11,7 @@ class Solution {
             return x==0 && y==0 && z==0;
         }
 
-        if (dp[i][x + 2 * n][y + n][z + n] != -1) return dp[i][x + 2 * n][y + n][z + n];
+        if (dp[i][x + offset][y + offset][z + offset] != -1) return dp[i][x + offset][y + offset][z + offset];
 
         int ans = 0;
         if(num[i]==1){
@@ -29,7 +29,7 @@ class Solution {
         }
 
 
-        return dp[i][x + 2 * n][y + n][z + n] = ans ;
+        return dp[i][x + offset][y + offset][z + offset] = ans ;
     }
 public:
     int countSequences(vector<int>& nums, long long k) {
@@ -57,7 +57,7 @@ public:
 
         static int dp[20][80][80][80];
         memset(dp, -1, sizeof(dp));
-     
+        offset=2*n;
         return rec(0,arr[0],arr[1],arr[2],dp);
     }   
 };
