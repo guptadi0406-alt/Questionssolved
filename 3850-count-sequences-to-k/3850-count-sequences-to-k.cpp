@@ -1,9 +1,9 @@
 class Solution {
 
     vector<int> num;
-    int n, offset;
+    int n;
    
-    int rec(int i,int x,int y,int z,int dp[][80][40][40]){
+    int rec(int i,int x,int y,int z,int dp[][80][80][80]){
         int rem = n - i;
         if (abs(x) > 2 * rem || abs(y) > rem || abs(z) > rem) return 0;
 
@@ -55,9 +55,9 @@ public:
 
         if(k>1 ||  arr[0] > 2 * n || arr[1] > n || arr[2] > n) return 0;
 
-        static int dp[20][80][40][40];
-        memset(dp, -1, sizeof(dp[0]) * n);
-        offset=2*n;
+        static int dp[20][80][80][80];
+        memset(dp, -1, sizeof(dp));
+     
         return rec(0,arr[0],arr[1],arr[2],dp);
     }   
 };
