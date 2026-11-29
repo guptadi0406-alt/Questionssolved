@@ -53,7 +53,7 @@ public:
             }
         }
 
-        if(k>1 ||  arr[0] > 2 * n || arr[1] > n || arr[2] > n) return 0;
+        if(k>1) return 0;
 
         static int dp[20][80][80][80];
         memset(dp, -1, sizeof(dp));
