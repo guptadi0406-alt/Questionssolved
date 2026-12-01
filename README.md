@@ -337,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
 | [0678-valid-parenthesis-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0678-valid-parenthesis-string) |
+| [0688-knight-probability-in-chessboard](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0688-knight-probability-in-chessboard) |
 | [0764-largest-plus-sign](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0764-largest-plus-sign) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0813-largest-sum-of-averages](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0813-largest-sum-of-averages) |
