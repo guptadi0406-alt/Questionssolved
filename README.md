@@ -109,6 +109,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3850-count-sequences-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3850-count-sequences-to-k) |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3867-sum-of-gcd-of-formed-pairs) |
 | [3875-construct-uniform-parity-array-i](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3875-construct-uniform-parity-array-i) |
+| [3877-minimum-removals-to-achieve-target-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3903-smallest-stable-index-i](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3904-smallest-stable-index-ii) |
 ## Sorting
@@ -312,6 +313,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1255-maximum-score-words-formed-by-letters](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3702-longest-subsequence-with-non-zero-bitwise-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3702-longest-subsequence-with-non-zero-bitwise-xor) |
+| [3877-minimum-removals-to-achieve-target-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 ## Sliding Window
 |  |
 | ------- |
@@ -353,6 +355,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2262-total-appeal-of-a-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2262-total-appeal-of-a-string) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3850-count-sequences-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3850-count-sequences-to-k) |
+| [3877-minimum-removals-to-achieve-target-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 ## String
 |  |
 | ------- |
