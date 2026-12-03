@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0668-kth-smallest-number-in-multiplication-table) |
 | [0991-broken-calculator](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1201-ugly-number-iii) |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1588-sum-of-all-odd-length-subarrays](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1588-sum-of-all-odd-length-subarrays) |
@@ -71,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1385-find-the-distance-value-between-two-arrays) |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1508-range-sum-of-sorted-subarray-sums) |
@@ -349,6 +351,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1255-maximum-score-words-formed-by-letters](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1255-maximum-score-words-formed-by-letters) |
 | [1262-greatest-sum-divisible-by-three](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1262-greatest-sum-divisible-by-three) |
 | [1278-palindrome-partitioning-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1278-palindrome-partitioning-iii) |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -546,10 +549,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 ## Game Theory
 |  |
 | ------- |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 ## Nim Game
 |  |
@@ -562,5 +567,6 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Zero-Sum Game
 |  |
 | ------- |
+| [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 <!---LeetCode Topics End-->
