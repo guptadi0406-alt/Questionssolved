@@ -74,6 +74,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1464-maximum-product-of-two-elements-in-an-array](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1464-maximum-product-of-two-elements-in-an-array) |
+| [1473-paint-house-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1473-paint-house-iii) |
 | [1498-number-of-subsequences-that-satisfy-the-given-sum-condition](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1498-number-of-subsequences-that-satisfy-the-given-sum-condition) |
 | [1508-range-sum-of-sorted-subarray-sums](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1508-range-sum-of-sorted-subarray-sums) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
@@ -353,6 +354,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1278-palindrome-partitioning-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1278-palindrome-partitioning-iii) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1420-build-array-where-you-can-find-the-maximum-exactly-k-comparisons) |
+| [1473-paint-house-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1473-paint-house-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1745-palindrome-partitioning-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1745-palindrome-partitioning-iv) |
