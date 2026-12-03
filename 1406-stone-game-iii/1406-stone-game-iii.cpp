@@ -69,8 +69,6 @@ public:
         dp.assign(n+1,vector<pair<int,int>>(3,{-1e9,-1e9}));
         pair<int,int> ans = rec(0,0,stoneValue);
 
-        cout << ans.first << " " << ans.second << '\n';
-
         if(ans.first>ans.second){
             return "Alice";
         }else if(ans.first<ans.second){
