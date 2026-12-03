@@ -6,7 +6,7 @@ class Solution {
 
         if(t<0) return 1e9;
         if(i == no_of_house){
-            cout << t << " ";
+
             return t==0 ? 0 : 1e9;
         }
 
