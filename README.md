@@ -235,6 +235,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0005-longest-palindromic-substring) |
 | [0832-flipping-an-image](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0832-flipping-an-image) |
 | [0881-boats-to-save-people](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0881-boats-to-save-people) |
 | [0948-bag-of-tokens](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0948-bag-of-tokens) |
@@ -337,6 +338,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0032-longest-valid-parentheses) |
 | [0132-palindrome-partitioning-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0132-palindrome-partitioning-ii) |
@@ -368,6 +370,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0032-longest-valid-parentheses) |
 | [0076-minimum-window-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0076-minimum-window-substring) |
@@ -574,4 +577,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
