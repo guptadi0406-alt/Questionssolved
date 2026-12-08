@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0523-continuous-subarray-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0523-continuous-subarray-sum) |
 | [0628-maximum-product-of-three-numbers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0628-maximum-product-of-three-numbers) |
 | [0668-kth-smallest-number-in-multiplication-table](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0668-kth-smallest-number-in-multiplication-table) |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [0991-broken-calculator](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0991-broken-calculator) |
 | [1201-ugly-number-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1201-ugly-number-iii) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
@@ -55,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0769-max-chunks-to-make-sorted](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0769-max-chunks-to-make-sorted) |
 | [0813-largest-sum-of-averages](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0813-largest-sum-of-averages) |
 | [0832-flipping-an-image](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0832-flipping-an-image) |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [0881-boats-to-save-people](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0881-boats-to-save-people) |
 | [0930-binary-subarrays-with-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0930-binary-subarrays-with-sum) |
 | [0948-bag-of-tokens](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0948-bag-of-tokens) |
@@ -351,6 +353,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0787-cheapest-flights-within-k-stops](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0787-cheapest-flights-within-k-stops) |
 | [0813-largest-sum-of-averages](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0813-largest-sum-of-averages) |
 | [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [0903-valid-permutations-for-di-sequence](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0903-valid-permutations-for-di-sequence) |
 | [0940-distinct-subsequences-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0940-distinct-subsequences-ii) |
 | [1255-maximum-score-words-formed-by-letters](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1255-maximum-score-words-formed-by-letters) |
@@ -557,11 +560,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Minimax
 |  |
 | ------- |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 ## Game Theory
 |  |
 | ------- |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 ## Nim Game
@@ -575,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Zero-Sum Game
 |  |
 | ------- |
+| [0877-stone-game](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0877-stone-game) |
 | [1406-stone-game-iii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1406-stone-game-iii) |
 | [1510-stone-game-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1510-stone-game-iv) |
 ## Manacher
