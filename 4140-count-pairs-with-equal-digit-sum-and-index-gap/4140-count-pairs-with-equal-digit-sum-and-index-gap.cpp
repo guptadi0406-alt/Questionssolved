@@ -3,7 +3,7 @@ public:
     long long countPairs(vector<int>& nums, int d) {
         int n = nums.size();
 
-        map<int,vector<int>> mp;
+        unordered_map<int,vector<int>> mp;
         long long ans = 0;
 
 
