@@ -1,7 +1,7 @@
 class Solution {
     string l,h;
     int m;
-    int dp[10][3][3][3];
+    int dp[5][3][3][3];
 
     int rec(int i,int nonsym,int tl,int th){
 
@@ -50,7 +50,7 @@ public:
         }
 
         memset(dp,-1,sizeof(dp));
-        
+
         return rec(0,0,1,1);
     }
 };
