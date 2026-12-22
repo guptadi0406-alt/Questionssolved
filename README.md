@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2469-convert-the-temperature](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2469-convert-the-temperature) |
 | [2652-sum-multiples](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2652-sum-multiples) |
 | [2709-greatest-common-divisor-traversal](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2709-greatest-common-divisor-traversal) |
+| [2719-count-of-integers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2719-count-of-integers) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3536-maximum-product-of-two-digits](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3536-maximum-product-of-two-digits) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
@@ -374,6 +375,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1745-palindrome-partitioning-iv](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1745-palindrome-partitioning-iv) |
 | [2063-vowels-of-all-substrings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2063-vowels-of-all-substrings) |
 | [2262-total-appeal-of-a-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2262-total-appeal-of-a-string) |
+| [2719-count-of-integers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2719-count-of-integers) |
 | [2801-count-stepping-numbers-in-range](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2801-count-stepping-numbers-in-range) |
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3747-count-distinct-integers-after-removing-zeros) |
@@ -409,6 +411,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2384-largest-palindromic-number](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2384-largest-palindromic-number) |
 | [2483-minimum-penalty-for-a-shop](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2483-minimum-penalty-for-a-shop) |
 | [2559-count-vowel-strings-in-ranges](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2559-count-vowel-strings-in-ranges) |
+| [2719-count-of-integers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2719-count-of-integers) |
 | [2801-count-stepping-numbers-in-range](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2801-count-stepping-numbers-in-range) |
 | [3090-maximum-length-substring-with-two-occurrences](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3090-maximum-length-substring-with-two-occurrences) |
 | [3498-reverse-degree-of-a-string](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3498-reverse-degree-of-a-string) |
