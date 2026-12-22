@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0172-factorial-trailing-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0172-factorial-trailing-zeroes) |
+| [0233-number-of-digit-one](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0233-number-of-digit-one) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0523-continuous-subarray-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0523-continuous-subarray-sum) |
@@ -346,6 +347,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0022-generate-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0022-generate-parentheses) |
 | [0032-longest-valid-parentheses](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0032-longest-valid-parentheses) |
 | [0132-palindrome-partitioning-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0132-palindrome-partitioning-ii) |
+| [0233-number-of-digit-one](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0233-number-of-digit-one) |
 | [0312-burst-balloons](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0312-burst-balloons) |
 | [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
@@ -515,6 +517,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0233-number-of-digit-one](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0233-number-of-digit-one) |
 | [3483-unique-3-digit-even-numbers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3483-unique-3-digit-even-numbers) |
 ## Bracket Sequences
 |  |
