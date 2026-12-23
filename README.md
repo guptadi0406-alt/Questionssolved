@@ -380,6 +380,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3007-maximum-number-that-sum-of-the-prices-is-less-than-or-equal-to-k) |
 | [3747-count-distinct-integers-after-removing-zeros](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3747-count-distinct-integers-after-removing-zeros) |
 | [3753-total-waviness-of-numbers-in-range-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3753-total-waviness-of-numbers-in-range-ii) |
+| [3791-number-of-balanced-integers-in-a-range](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3791-number-of-balanced-integers-in-a-range) |
 | [3850-count-sequences-to-k](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3850-count-sequences-to-k) |
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 ## String
