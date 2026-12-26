@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
+| [0518-coin-change-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0518-coin-change-ii) |
 | [0523-continuous-subarray-sum](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0523-continuous-subarray-sum) |
 | [0525-contiguous-array](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0525-contiguous-array) |
 | [0605-can-place-flowers](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0605-can-place-flowers) |
@@ -361,6 +362,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0309-best-time-to-buy-and-sell-stock-with-cooldown](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0309-best-time-to-buy-and-sell-stock-with-cooldown) |
 | [0312-burst-balloons](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0312-burst-balloons) |
 | [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
+| [0518-coin-change-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0518-coin-change-ii) |
 | [0576-out-of-boundary-paths](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0576-out-of-boundary-paths) |
 | [0583-delete-operation-for-two-strings](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0583-delete-operation-for-two-strings) |
 | [0600-non-negative-integers-without-consecutive-ones](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0600-non-negative-integers-without-consecutive-ones) |
@@ -578,6 +580,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0474-ones-and-zeroes](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0474-ones-and-zeroes) |
+| [0518-coin-change-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0518-coin-change-ii) |
 ## 0-1 Knapsack
 |  |
 | ------- |
@@ -632,4 +635,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0307-range-sum-query-mutable](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0307-range-sum-query-mutable) |
+## Complete Knapsack
+|  |
+| ------- |
+| [0518-coin-change-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0518-coin-change-ii) |
 <!---LeetCode Topics End-->
