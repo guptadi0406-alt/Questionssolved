@@ -131,6 +131,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3877-minimum-removals-to-achieve-target-xor](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3877-minimum-removals-to-achieve-target-xor) |
 | [3903-smallest-stable-index-i](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
@@ -183,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3719-longest-balanced-subarray-i](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3719-longest-balanced-subarray-i) |
 | [3903-smallest-stable-index-i](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3903-smallest-stable-index-i) |
 | [3904-smallest-stable-index-ii](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3904-smallest-stable-index-ii) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Depth-First Search
 |  |
 | ------- |
