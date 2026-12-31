@@ -214,6 +214,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/guptadi0406-alt/Questionssolved/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1368-minimum-cost-to-make-at-least-one-valid-path-in-a-grid) |
+| [1791-find-center-of-star-graph](https://github.com/guptadi0406-alt/Questionssolved/tree/master/1791-find-center-of-star-graph) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2685-count-the-number-of-complete-components](https://github.com/guptadi0406-alt/Questionssolved/tree/master/2685-count-the-number-of-complete-components) |
 | [3310-remove-methods-from-project](https://github.com/guptadi0406-alt/Questionssolved/tree/master/3310-remove-methods-from-project) |
